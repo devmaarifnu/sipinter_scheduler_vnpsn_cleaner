@@ -1,0 +1,97 @@
+2024-09-11 21:20:57,120 [INFO]: App go go go..
+2024-09-11 21:20:58,121 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:20:58,122 [INFO]: Job is running...
+2024-09-11 21:20:58,122 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:20:58,124 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:20:58,137 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:20:58,138 [INFO]: Request failed with status code 404
+2024-09-11 21:20:59,140 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:20:59,140 [INFO]: Job is running...
+2024-09-11 21:20:59,140 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:20:59,142 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:20:59,156 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:20:59,158 [INFO]: Request failed with status code 404
+2024-09-11 21:21:00,159 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:00,159 [INFO]: Job is running...
+2024-09-11 21:21:00,160 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:00,161 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:00,175 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:00,177 [INFO]: Request failed with status code 404
+2024-09-11 21:21:01,178 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:01,179 [INFO]: Job is running...
+2024-09-11 21:21:01,179 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:01,181 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:01,196 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:01,197 [INFO]: Request failed with status code 404
+2024-09-11 21:21:02,199 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:02,199 [INFO]: Job is running...
+2024-09-11 21:21:02,199 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:02,201 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:02,217 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:02,218 [INFO]: Request failed with status code 404
+2024-09-11 21:21:03,219 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:03,220 [INFO]: Job is running...
+2024-09-11 21:21:03,220 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:03,221 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:03,238 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:03,239 [INFO]: Request failed with status code 404
+2024-09-11 21:21:04,241 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:04,242 [INFO]: Job is running...
+2024-09-11 21:21:04,242 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:04,243 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:04,267 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:04,269 [INFO]: Request failed with status code 404
+2024-09-11 21:21:05,271 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:05,271 [INFO]: Job is running...
+2024-09-11 21:21:05,271 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:05,272 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:05,287 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:05,289 [INFO]: Request failed with status code 404
+2024-09-11 21:21:06,290 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:06,290 [INFO]: Job is running...
+2024-09-11 21:21:06,290 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:06,292 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:06,306 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:06,310 [INFO]: Request failed with status code 404
+2024-09-11 21:21:07,312 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:07,313 [INFO]: Job is running...
+2024-09-11 21:21:07,313 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:07,316 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:07,335 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:07,336 [INFO]: Request failed with status code 404
+2024-09-11 21:21:08,338 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:08,338 [INFO]: Job is running...
+2024-09-11 21:21:08,338 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:08,340 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:08,354 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:08,356 [INFO]: Request failed with status code 404
+2024-09-11 21:21:09,363 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:09,363 [INFO]: Job is running...
+2024-09-11 21:21:09,363 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:09,365 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:09,386 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:09,388 [INFO]: Request failed with status code 404
+2024-09-11 21:21:10,390 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:10,391 [INFO]: Job is running...
+2024-09-11 21:21:10,391 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:10,392 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:10,413 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:10,415 [INFO]: Request failed with status code 404
+2024-09-11 21:21:11,416 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:11,416 [INFO]: Job is running...
+2024-09-11 21:21:11,416 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:11,417 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:11,433 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:11,434 [INFO]: Request failed with status code 404
+2024-09-11 21:21:12,436 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:12,437 [INFO]: Job is running...
+2024-09-11 21:21:12,437 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:12,439 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:12,453 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:12,454 [INFO]: Request failed with status code 404
+2024-09-11 21:21:13,456 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:21:13,456 [INFO]: Job is running...
+2024-09-11 21:21:13,456 [INFO]: GET request to http://127.0.0.1/api/clean-vnpsn
+2024-09-11 21:21:13,458 [DEBUG]: Starting new HTTP connection (1): 127.0.0.1:80
+2024-09-11 21:21:13,477 [DEBUG]: http://127.0.0.1:80 "GET /api/clean-vnpsn HTTP/10" 404 None
+2024-09-11 21:21:13,478 [INFO]: Request failed with status code 404

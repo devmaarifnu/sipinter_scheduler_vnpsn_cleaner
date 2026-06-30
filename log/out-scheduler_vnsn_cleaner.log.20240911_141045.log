@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/var/www/python_services/sipinter_scheduler_vnpsn_cleaner/scheduler_vnsn_cleaner.py", line 5, in <module>
+    import schedule
+ModuleNotFoundError: No module named 'schedule'

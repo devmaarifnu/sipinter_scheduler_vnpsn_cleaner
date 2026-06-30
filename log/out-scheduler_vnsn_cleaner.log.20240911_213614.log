@@ -1,0 +1,428 @@
+2024-09-11 21:35:03,531 [INFO]: App go go go..
+2024-09-11 21:35:04,532 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:04,533 [INFO]: Job is running...
+2024-09-11 21:35:04,533 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:04,536 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:04,540 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:04,542 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:04,580 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:05,584 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:05,584 [INFO]: Job is running...
+2024-09-11 21:35:05,584 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:05,585 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:05,588 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:05,589 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:05,618 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:06,621 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:06,621 [INFO]: Job is running...
+2024-09-11 21:35:06,621 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:06,623 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:06,625 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:06,626 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:06,654 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:07,658 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:07,658 [INFO]: Job is running...
+2024-09-11 21:35:07,658 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:07,660 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:07,662 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:07,663 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:07,695 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:08,697 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:08,698 [INFO]: Job is running...
+2024-09-11 21:35:08,698 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:08,699 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:08,702 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:08,704 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:08,727 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:09,730 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:09,731 [INFO]: Job is running...
+2024-09-11 21:35:09,731 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:09,733 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:09,736 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:09,738 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:09,767 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:10,775 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:10,775 [INFO]: Job is running...
+2024-09-11 21:35:10,775 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:10,777 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:10,779 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:10,781 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:10,815 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:11,818 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:11,818 [INFO]: Job is running...
+2024-09-11 21:35:11,818 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:11,820 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:11,823 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:11,825 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:11,853 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:12,856 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:12,857 [INFO]: Job is running...
+2024-09-11 21:35:12,857 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:12,858 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:12,861 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:12,862 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:12,896 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:13,900 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:13,900 [INFO]: Job is running...
+2024-09-11 21:35:13,900 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:13,902 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:13,905 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:13,906 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:13,930 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:14,933 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:14,934 [INFO]: Job is running...
+2024-09-11 21:35:14,934 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:14,936 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:14,943 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:14,948 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:14,978 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:15,982 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:15,983 [INFO]: Job is running...
+2024-09-11 21:35:15,983 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:15,985 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:15,988 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:15,991 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:16,030 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:17,034 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:17,035 [INFO]: Job is running...
+2024-09-11 21:35:17,035 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:17,037 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:17,039 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:17,041 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:17,069 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:18,073 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:18,073 [INFO]: Job is running...
+2024-09-11 21:35:18,073 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:18,075 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:18,077 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:18,079 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:18,107 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:19,111 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:19,111 [INFO]: Job is running...
+2024-09-11 21:35:19,111 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:19,113 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:19,115 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:19,117 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:19,150 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:20,154 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:20,154 [INFO]: Job is running...
+2024-09-11 21:35:20,154 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:20,155 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:20,158 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:20,160 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:20,187 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:21,191 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:21,191 [INFO]: Job is running...
+2024-09-11 21:35:21,191 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:21,192 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:21,195 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:21,197 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:21,227 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:22,231 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:22,231 [INFO]: Job is running...
+2024-09-11 21:35:22,232 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:22,233 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:22,242 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:22,243 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:22,276 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:23,280 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:23,280 [INFO]: Job is running...
+2024-09-11 21:35:23,281 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:23,282 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:23,285 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:23,286 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:23,315 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:24,318 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:24,319 [INFO]: Job is running...
+2024-09-11 21:35:24,319 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:24,320 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:24,323 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:24,325 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:24,354 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:25,357 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:25,357 [INFO]: Job is running...
+2024-09-11 21:35:25,358 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:25,359 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:25,361 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:25,362 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:25,388 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:26,391 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:26,391 [INFO]: Job is running...
+2024-09-11 21:35:26,391 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:26,393 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:26,394 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:26,395 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:26,421 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:27,423 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:27,424 [INFO]: Job is running...
+2024-09-11 21:35:27,424 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:27,426 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:27,429 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:27,430 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:27,457 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:28,459 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:28,460 [INFO]: Job is running...
+2024-09-11 21:35:28,460 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:28,461 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:28,464 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:28,466 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:28,498 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:29,501 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:29,501 [INFO]: Job is running...
+2024-09-11 21:35:29,501 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:29,503 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:29,505 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:29,506 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:29,535 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:30,538 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:30,538 [INFO]: Job is running...
+2024-09-11 21:35:30,539 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:30,540 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:30,542 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:30,543 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:30,570 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:31,572 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:31,573 [INFO]: Job is running...
+2024-09-11 21:35:31,573 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:31,574 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:31,576 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:31,577 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:31,604 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:32,607 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:32,608 [INFO]: Job is running...
+2024-09-11 21:35:32,608 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:32,610 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:32,612 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:32,613 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:32,634 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:33,638 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:33,638 [INFO]: Job is running...
+2024-09-11 21:35:33,638 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:33,639 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:33,643 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:33,644 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:33,668 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:34,671 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:34,671 [INFO]: Job is running...
+2024-09-11 21:35:34,671 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:34,672 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:34,674 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:34,675 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:34,714 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:35,717 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:35,718 [INFO]: Job is running...
+2024-09-11 21:35:35,718 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:35,719 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:35,723 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:35,724 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:35,750 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:36,753 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:36,754 [INFO]: Job is running...
+2024-09-11 21:35:36,754 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:36,755 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:36,758 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:36,759 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:36,788 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:37,791 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:37,792 [INFO]: Job is running...
+2024-09-11 21:35:37,792 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:37,793 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:37,796 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:37,797 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:37,827 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:38,830 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:38,830 [INFO]: Job is running...
+2024-09-11 21:35:38,831 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:38,832 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:38,835 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:38,836 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:38,866 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:39,869 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:39,870 [INFO]: Job is running...
+2024-09-11 21:35:39,870 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:39,871 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:39,874 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:39,875 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:39,909 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:40,913 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:40,913 [INFO]: Job is running...
+2024-09-11 21:35:40,913 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:40,914 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:40,917 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:40,919 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:40,948 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:41,951 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:41,952 [INFO]: Job is running...
+2024-09-11 21:35:41,952 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:41,954 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:41,956 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:41,958 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:41,988 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:42,991 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:42,992 [INFO]: Job is running...
+2024-09-11 21:35:42,992 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:42,994 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:42,996 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:42,998 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:43,023 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:44,026 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:44,026 [INFO]: Job is running...
+2024-09-11 21:35:44,027 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:44,028 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:44,030 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:44,032 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:44,059 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:45,062 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:45,063 [INFO]: Job is running...
+2024-09-11 21:35:45,063 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:45,064 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:45,067 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:45,068 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:45,096 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:46,099 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:46,099 [INFO]: Job is running...
+2024-09-11 21:35:46,099 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:46,100 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:46,103 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:46,104 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:46,132 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:47,134 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:47,135 [INFO]: Job is running...
+2024-09-11 21:35:47,135 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:47,136 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:47,138 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:47,140 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:47,167 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:48,171 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:48,172 [INFO]: Job is running...
+2024-09-11 21:35:48,172 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:48,174 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:48,177 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:48,179 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:48,215 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:49,217 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:49,218 [INFO]: Job is running...
+2024-09-11 21:35:49,218 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:49,219 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:49,222 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:49,223 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:49,255 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:50,258 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:50,258 [INFO]: Job is running...
+2024-09-11 21:35:50,258 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:50,259 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:50,262 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:50,263 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:50,290 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:51,293 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:51,293 [INFO]: Job is running...
+2024-09-11 21:35:51,293 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:51,295 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:51,297 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:51,298 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:51,325 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:52,328 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:52,328 [INFO]: Job is running...
+2024-09-11 21:35:52,328 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:52,329 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:52,332 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:52,333 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:52,358 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:53,361 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:53,361 [INFO]: Job is running...
+2024-09-11 21:35:53,362 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:53,363 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:53,366 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:53,367 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:53,394 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:54,397 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:54,397 [INFO]: Job is running...
+2024-09-11 21:35:54,397 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:54,398 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:54,401 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:54,403 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:54,430 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:55,433 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:55,433 [INFO]: Job is running...
+2024-09-11 21:35:55,433 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:55,435 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:55,437 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:55,438 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:55,466 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:56,469 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:56,470 [INFO]: Job is running...
+2024-09-11 21:35:56,470 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:56,471 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:56,473 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:56,474 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:56,497 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:57,500 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:57,501 [INFO]: Job is running...
+2024-09-11 21:35:57,501 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:57,502 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:57,505 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:57,507 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:57,537 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:58,541 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:58,541 [INFO]: Job is running...
+2024-09-11 21:35:58,542 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:58,543 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:58,546 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:58,548 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:58,580 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:35:59,583 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:35:59,584 [INFO]: Job is running...
+2024-09-11 21:35:59,584 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:35:59,585 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:35:59,589 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:35:59,590 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:35:59,623 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:00,627 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:00,627 [INFO]: Job is running...
+2024-09-11 21:36:00,627 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:00,629 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:00,631 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:00,632 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:00,657 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:01,663 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:01,664 [INFO]: Job is running...
+2024-09-11 21:36:01,664 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:01,666 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:01,675 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:01,677 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:01,729 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:02,732 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:02,732 [INFO]: Job is running...
+2024-09-11 21:36:02,732 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:02,734 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:02,737 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:02,738 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:02,769 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:03,772 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:03,773 [INFO]: Job is running...
+2024-09-11 21:36:03,773 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:03,775 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:03,778 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:03,779 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:03,807 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:04,810 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:04,810 [INFO]: Job is running...
+2024-09-11 21:36:04,810 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:04,811 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:04,814 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:04,815 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:04,845 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:05,848 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:05,848 [INFO]: Job is running...
+2024-09-11 21:36:05,848 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:05,850 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:05,852 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:05,854 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:05,901 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None
+2024-09-11 21:36:06,904 [DEBUG]: Running job Job(interval=1, unit=seconds, do=job, args=(), kwargs={})
+2024-09-11 21:36:06,905 [INFO]: Job is running...
+2024-09-11 21:36:06,905 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:36:06,906 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:36:06,908 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:36:06,909 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:36:06,932 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None

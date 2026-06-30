@@ -1,0 +1,8 @@
+2024-09-11 21:36:14,527 [INFO]: App go go go..
+2024-09-11 21:37:00,573 [DEBUG]: Running job Job(interval=1, unit=days, do=job, args=(), kwargs={})
+2024-09-11 21:37:00,573 [INFO]: Job is running...
+2024-09-11 21:37:00,573 [INFO]: GET request to http://sipinter.maarifnu.or.id/api/clean-vnpsn
+2024-09-11 21:37:00,577 [DEBUG]: Starting new HTTP connection (1): sipinter.maarifnu.or.id:80
+2024-09-11 21:37:00,580 [DEBUG]: http://sipinter.maarifnu.or.id:80 "GET /api/clean-vnpsn HTTP/11" 301 344
+2024-09-11 21:37:00,582 [DEBUG]: Starting new HTTPS connection (1): sipinter.maarifnu.or.id:443
+2024-09-11 21:37:00,617 [DEBUG]: https://sipinter.maarifnu.or.id:443 "GET /api/clean-vnpsn HTTP/11" 200 None

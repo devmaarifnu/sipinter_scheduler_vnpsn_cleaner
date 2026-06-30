@@ -1,0 +1,5 @@
+# config.yaml
+api:
+  url: http://sipinter.maarifnu.or.id/api/clean-vnpsn
+  auth: 123
+cron_every: "23:59"
